@@ -1,7 +1,7 @@
 Welcome to the conflict wiki!
 
 <details>
-<summary>Lorem ipsum　！！</summary>
+<summary>Lorem ipsum　 !!</summary>
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do  
 eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut  
